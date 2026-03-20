@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D.N.A. Bartending — Premium Event Bar · Across France</title>
+<meta name="description" content="Premium event bar agency serving events across France. Tailor-made open bar, exceptional bartenders and glassware rental, wherever excellence is expected.">
+<meta name="theme-color" content="#060606">
+<meta property="og:title" content="D.N.A. Bartending — Premium Event Bar">
+<meta property="og:description" content="Tailor-made open bar, exceptional bartenders and premium tableware for events across France.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<div id="cursor-ring" aria-hidden="true"></div>
+
+<!-- ══ NAV ══ -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo" aria-label="D.N.A. Bartending — Home">
+    D.N.A. Bartending
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#galerie">Gallery</a></li>
+    <li><a href="#evenements">Events</a></li>
+    <li><a href="#engagements">Commitments</a></li>
+    <li><a href="#contact" class="nav-cta">Free quote</a></li>
+  </ul>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div id="mobile-menu" role="dialog" aria-label="Mobile menu" aria-modal="true">
+  <a href="#services"    class="ml">Services</a>
+  <a href="#galerie"     class="ml">Gallery</a>
+  <a href="#evenements"  class="ml">Events</a>
+  <a href="#engagements" class="ml">Commitments</a>
+  <a href="#contact"     class="ml">Contact</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section id="hero" aria-label="Home">
+  <div class="hero-photo" aria-hidden="true">
+    <picture>
+      <source
+        srcset="images/hero-bg-768.jpg 768w, images/hero-bg-1280.jpg 1280w, images/hero-bg.jpg 1600w"
+        sizes="100vw">
+      <img src="images/hero-bg.jpg"
+           srcset="images/hero-bg-768.jpg 768w, images/hero-bg-1280.jpg 1280w, images/hero-bg.jpg 1600w"
+           sizes="100vw"
+           alt="Elegant evening with a D.N.A. Bartending bar"
+           fetchpriority="high"
+           decoding="async">
+    </picture>
+  </div>
+  <div class="hero-grid" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <h1 class="hero-h1">
+      <span class="line"><span>The art of the bar,</span></span>
+      <span class="line"><span><em>at the heart</em></span></span>
+      <span class="line"><span>of the moment.</span></span>
+    </h1>
+
+    <p class="hero-sub">
+      Exceptional bartenders · Tailor-made open bar · Premium tableware rental<br>
+      Across France, wherever excellence is expected.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-gold">
+        <span class="btn-text">Request a quote</span>
+        <span class="btn-arrow" aria-hidden="true"></span>
+      </a>
+      <a href="#services" class="btn btn-outline">
+        <span class="btn-text">Explore our services</span>
+        <span class="btn-arrow" aria-hidden="true"></span>
+      </a>
+      <a href="https://www.dna-bartending.com/_files/ugd/60c26e_0d62b0560ff94bda9ce8e99123463bf0.pdf"
+         target="_blank" rel="noopener" class="btn btn-ghost">
+        <span class="btn-text">↓ 2025 brochure</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats" role="list">
+    <div class="hero-stat" role="listitem">
+      <span class="stat-num">500+</span>
+      <span class="stat-lbl">Events delivered</span>
+    </div>
+    <div class="hero-stat" role="listitem">
+      <div id="dynamic-reviews" class="fade-transition" aria-live="polite">
+        <p class="review-quote">"An unforgettable experience for our wedding."</p>
+        <p class="review-author">Sarah & Marc</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section id="services" data-ghost="01">
+  <div class="services-grid">
+
+    <a class="service-panel service-panel-link" data-reveal href="bartending.html" aria-label="Open the D.N.A. Bartending page">
+      <div class="service-photo service-photo-collage">
+        <img src="images/atelier-dna-372.avif" alt="D.N.A. bartending atelier portrait" loading="lazy">
+        <img src="images/img-1873-enhanced-nr.avif" alt="Cocktail service by D.N.A. Bartending" loading="lazy">
+        <img src="images/varna-studios-engage-paris-123.avif" alt="Elegant bartending scene in Paris" loading="lazy">
+        <img src="images/dna-castel-bay-30.avif" alt="D.N.A. bar setup at Castel Bay" loading="lazy">
+        <img src="images/atelier-dna-164.avif" alt="D.N.A. team at work" loading="lazy">
+        <img src="images/mailys-fortune-photography-celebrate-chate.avif" alt="Celebration moment captured at a D.N.A. event" loading="lazy">
+        <div class="service-photo-badge">6 featured moments</div>
+      </div>
+      <div class="service-text">
+        <span class="service-num" aria-hidden="true">01</span>
+        <div class="service-tag"><span class="label">Event Bar</span></div>
+        <h2 class="service-h">Our Bar<br><em>Solutions</em></h2>
+        <p class="service-p">
+          From private villas to large-scale corporate events, we provide fully autonomous bar structures and professional equipment.
+        </p>
+        <ul class="service-features">
+          <li>Mobile bars with integrated LED lighting</li>
+          <li>Professional mixology tools and equipment</li>
+          <li>Autonomous water and electricity systems</li>
+          <li>Customizable bar fronts (Branding & Themes)</li>
+          <li>Premium glassware and crystal options</li>
+          <li>Logistics, installation, and removal included</li>
+        </ul>
+        <span class="btn btn-gold">
+          <span class="btn-text">Open Bartending Page</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </span>
+      </div>
+    </a>
+
+    <a class="service-panel service-panel-link" data-reveal data-d="2" href="renting.html" aria-label="Open the D.N.A. Renting page">
+      <div class="service-photo">
+        <picture>
+          <source
+            srcset="images/renting-1-768.jpg 768w, images/renting-1-1280.jpg 1280w, images/renting-1.jpg 1600w"
+            sizes="(max-width: 1024px) 100vw, 50vw">
+          <img src="images/renting-1.jpg"
+               srcset="images/renting-1-768.jpg 768w, images/renting-1-1280.jpg 1280w, images/renting-1.jpg 1600w"
+               sizes="(max-width: 1024px) 100vw, 50vw"
+               alt="Glassware and tableware by D.N.A. Renting"
+               loading="lazy"
+               decoding="async">
+        </picture>
+      </div>
+      <div class="service-text">
+        <span class="service-num" aria-hidden="true">02</span>
+        <div class="service-tag"><span class="label">Tableware Rental</span></div>
+        <h2 class="service-h">D.N.A.<br><em>Renting</em></h2>
+        <p class="service-p">
+          Elevate your tables with our curated collection of premium glassware and table settings. Every detail is designed so your event radiates effortless elegance.
+        </p>
+        <ul class="service-features">
+          <li>Curated premium glassware</li>
+          <li>Tableware and dining pieces</li>
+          <li>Premium bar accessories</li>
+          <li>Delivery and pickup included</li>
+          <li>Certified inventory with no surprises</li>
+          <li>Rental by item or by set</li>
+        </ul>
+        <span class="btn btn-outline">
+          <span class="btn-text">Open Renting Page</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<div class="divider-gold" aria-hidden="true"></div>
+
+<!-- ══ GALLERY ══ -->
+<section id="galerie" aria-labelledby="gal-title">
+  <div class="container">
+    <div class="section-header">
+      <div data-reveal>
+        <div class="section-label-row"><span class="label">Gallery</span></div>
+        <h2 class="section-title" id="gal-title">Every service,<br><em>a memory.</em></h2>
+      </div>
+      <p class="section-desc" data-reveal data-d="2">
+        Across France, every event we shape leaves a mark. Here are a few moments captured at the heart of our work.
+      </p>
+    </div>
+  </div>
+
+  <div class="gallery-grid" role="list" aria-label="D.N.A. Bartending photo gallery">
+    <div class="g-item" role="listitem" data-reveal>
+      <img src="images/bartending-3.jpg" alt="D.N.A. event bar at a wedding" loading="lazy">
+      <div class="g-overlay"><span>Event Bar</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal data-d="1">
+      <img src="images/cocktail-1.jpg" alt="D.N.A. Bartending signature cocktail" loading="lazy">
+      <div class="g-overlay"><span>Signature Cocktail</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal data-d="2">
+      <img src="images/gala.jpg" alt="Gala evening" loading="lazy">
+      <div class="g-overlay"><span>Gala Evening</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal data-d="1">
+      <img src="images/renting-2.jpg" alt="D.N.A. Renting glassware" loading="lazy">
+      <div class="g-overlay"><span>DNA Renting</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal data-d="3">
+      <img src="images/bartending-2.jpg" alt="Bartender in action" loading="lazy">
+      <div class="g-overlay"><span>Bartender Premium</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal data-d="2">
+      <img src="images/celebration.jpg" alt="Private celebration" loading="lazy">
+      <div class="g-overlay"><span>Celebration</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal>
+      <img src="images/cocktail-2.jpg" alt="Cocktails" loading="lazy">
+      <div class="g-overlay"><span>Cocktails</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal data-d="1">
+      <img src="images/dinner-party.jpg" alt="Private dinner" loading="lazy">
+      <div class="g-overlay"><span>Private Dinner</span></div>
+    </div>
+    <div class="g-item" role="listitem" data-reveal data-d="2">
+      <img src="images/brunch.jpg" alt="D.N.A. brunch service" loading="lazy">
+      <div class="g-overlay"><span>Brunch & Detox Bar</span></div>
+    </div>
+  </div>
+
+  <div class="gallery-cta-row" data-reveal>
+    <a href="https://www.instagram.com/dna.bartending" target="_blank" rel="noopener" class="btn btn-outline">
+      <span class="btn-text">See more on Instagram @dna.bartending</span>
+      <span class="btn-arrow" aria-hidden="true"></span>
+    </a>
+  </div>
+</section>
+
+<div class="divider-gold" aria-hidden="true"></div>
+
+<!-- ══ EVENTS ══ -->
+<section id="evenements" class="section" aria-labelledby="ev-title">
+  <div class="container">
+    <div class="section-header">
+      <div data-reveal>
+        <div class="section-label-row"><span class="label">Events</span></div>
+        <h2 class="section-title" id="ev-title">Whatever<br>the occasion,<br><em>we are there.</em></h2>
+      </div>
+      <p class="section-desc" data-reveal data-d="2">
+        From intimate weddings to prestigious galas, our team adapts to every setting with the same rigor and the same passion for detail.
+      </p>
+    </div>
+
+    <div class="events-grid">
+      <div class="e-card" data-reveal><div class="e-top"><span class="label">01</span><span class="e-dot"></span></div><h4>Wedding</h4><p>A dream bar for the most beautiful day. Welcome cocktails, open bar and a detox bar the next morning.</p><span class="e-num" aria-hidden="true">1</span></div>
+      <div class="e-card" data-reveal data-d="1"><div class="e-top"><span class="label">02</span><span class="e-dot"></span></div><h4>Gala evening</h4><p>Elegance, discretion and seamless service. The excellence of high-end hospitality, without compromise.</p><span class="e-num" aria-hidden="true">2</span></div>
+      <div class="e-card" data-reveal data-d="2"><div class="e-top"><span class="label">03</span><span class="e-dot"></span></div><h4>Celebrations</h4><p>Birthdays, christenings, bar and bat mitzvahs. Our bartenders turn your party into a unique show.</p><span class="e-num" aria-hidden="true">3</span></div>
+      <div class="e-card" data-reveal data-d="3"><div class="e-top"><span class="label">04</span><span class="e-dot"></span></div><h4>Cocktail reception</h4><p>Openings, boutique launches, farewells... Every occasion deserves a bar worthy of the moment.</p><span class="e-num" aria-hidden="true">4</span></div>
+      <div class="e-card" data-reveal><div class="e-top"><span class="label">05</span><span class="e-dot"></span></div><h4>Private party</h4><p>A personal bartender for your evening. At D.N.A. Bartending, luxury has no minimum threshold.</p><span class="e-num" aria-hidden="true">5</span></div>
+      <div class="e-card" data-reveal data-d="1"><div class="e-top"><span class="label">06</span><span class="e-dot"></span></div><h4>Conference & meeting</h4><p>Barista coffee and refined mocktails: offer your partners an experience that sets you apart.</p><span class="e-num" aria-hidden="true">6</span></div>
+      <div class="e-card" data-reveal data-d="2"><div class="e-top"><span class="label">07</span><span class="e-dot"></span></div><h4>Brunch</h4><p>Juice bar, hot drinks, detox bar. Our morning celebrations receive the same care as our evening events.</p><span class="e-num" aria-hidden="true">7</span></div>
+      <div class="e-card" data-reveal data-d="3"><div class="e-top"><span class="label">08</span><span class="e-dot"></span></div><h4>Bespoke</h4><p>Your project is unique. Tell us about it and we will build the ideal format together.</p><span class="e-num" aria-hidden="true">8</span></div>
+    </div>
+
+    <div style="text-align:center;margin-top:52px;" data-reveal>
+      <a href="#contact" class="btn btn-gold">
+        <span class="btn-text">Discuss my event</span>
+        <span class="btn-arrow" aria-hidden="true"></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMMITMENTS ══ -->
+<section id="engagements" class="section" aria-labelledby="commit-title" data-ghost="02">
+  <div class="container">
+    <div class="section-header">
+      <div data-reveal>
+        <div class="section-label-row"><span class="label">Our promise</span></div>
+        <h2 class="section-title" id="commit-title">What truly<br>sets us<br><em>apart.</em></h2>
+      </div>
+      <p class="section-desc" data-reveal data-d="2">
+        Behind every drink served lies meticulous organization, demanding talent selection and an absolute commitment to your satisfaction.
+      </p>
+    </div>
+    <div class="commit-grid">
+      <div class="commit" data-reveal><span class="commit-num">— 01</span><h4>Selective recruitment</h4><p>Every bartender is chosen for technical skill, presence and the ability to create atmosphere. We never compromise on human quality.</p></div>
+      <div class="commit" data-reveal data-d="1"><span class="commit-num">— 02</span><h4>Tailored by default</h4><p>No standard package. We build every proposal around your event, your audience and your ambitions. Your satisfaction is our signature.</p></div>
+      <div class="commit" data-reveal data-d="2"><span class="commit-num">— 03</span><h4>Absolute reliability</h4><p>Punctuality, preparation, responsiveness. On the day, every detail matters. Our organization leaves no room for improvisation.</p></div>
+      <div class="commit" data-reveal><span class="commit-num">— 04</span><h4>Premium equipment</h4><p>Mobile bars, tools and glassware: everything is maintained and selected with care to reflect the level of excellence you expect.</p></div>
+      <div class="commit" data-reveal data-d="1"><span class="commit-num">— 05</span><h4>French roots, national reach</h4><p>Based in France, we travel nationwide to bring the same level of precision, elegance and care to every event, wherever your project takes us.</p></div>
+      <div class="commit" data-reveal data-d="2"><span class="commit-num">— 06</span><h4>Creativity in service of taste</h4><p>Our cocktails are designed to surprise without alienating. Personalized menus that match your world and delight your most demanding guests.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="process" class="section" aria-labelledby="process-title">
+  <div class="container">
+    <div class="section-header">
+      <div data-reveal>
+        <div class="section-label-row"><span class="label">How it works</span></div>
+        <h2 class="section-title" id="process-title">From inquiry<br>to <em>event day,</em><br>without friction.</h2>
+      </div>
+      <p class="section-desc" data-reveal data-d="2">
+        Our process is designed to be simple for you and flawless for your guests. Four steps, zero stress.
+      </p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step" data-reveal><span class="p-num" aria-hidden="true">01</span><h4>You contact us</h4><p>Form, phone or email: describe your project and expectations in just a few lines.</p><div class="p-arrow" aria-hidden="true"></div></div>
+      <div class="process-step" data-reveal data-d="1"><span class="p-num" aria-hidden="true">02</span><h4>We build your offer</h4><p>A tailor-made proposal adapted to your event, your venue and the profile of your guests.</p><div class="p-arrow" aria-hidden="true"></div></div>
+      <div class="process-step" data-reveal data-d="2"><span class="p-num" aria-hidden="true">03</span><h4>Approval & preparation</h4><p>You approve the quote. We handle everything: logistics, equipment, team and cocktail menu.</p><div class="p-arrow" aria-hidden="true"></div></div>
+      <div class="process-step" data-reveal data-d="3"><span class="p-num" aria-hidden="true">04</span><h4>On the day, we deliver</h4><p>Our bartenders arrive early, install the bar and provide an impeccable service from start to finish.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TERRITORY ══ -->
+<section id="territoire" aria-labelledby="terr-title">
+  <div class="territory-bg" aria-hidden="true">France</div>
+  <div class="territory-inner container">
+    <div data-reveal>
+      <div class="section-label-row" style="justify-content:center"><span class="label">Where we work</span></div>
+      <h2 class="section-title" id="terr-title" style="text-align:center;margin:20px auto 40px;">Across France,<br><em>wherever you host.</em></h2>
+    </div>
+    <div class="cities-row" data-reveal data-d="2">
+      <a href="#contact" class="city-tag">Paris</a>
+      <span class="city-sep" aria-hidden="true"></span>
+      <a href="#contact" class="city-tag">Lyon</a>
+      <span class="city-sep" aria-hidden="true"></span>
+      <a href="#contact" class="city-tag">Bordeaux</a>
+      <span class="city-sep" aria-hidden="true"></span>
+      <a href="#contact" class="city-tag">Marseille</a>
+      <span class="city-sep" aria-hidden="true"></span>
+      <a href="#contact" class="city-tag">Lille</a>
+      <span class="city-sep" aria-hidden="true"></span>
+      <a href="#contact" class="city-tag">Toulouse</a>
+      <span class="city-sep" aria-hidden="true"></span>
+      <a href="#contact" class="city-tag">Across France</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" class="section" aria-labelledby="contact-title">
+  <div class="container">
+    <div data-reveal>
+      <div class="section-label-row"><span class="label">Contact</span></div>
+      <h2 class="section-title" id="contact-title">Let's talk about your<br><em>next event.</em></h2>
+    </div>
+
+    <div class="contact-wrap">
+      <div class="contact-left" data-reveal>
+        <div class="c-item"><span class="label">Phone</span><a href="tel:+33494675852">(+33) 04 94 67 58 52</a></div>
+        <div class="c-item"><span class="label">Email</span><a href="mailto:contact@dna-bartending.com">contact@dna-bartending.com</a></div>
+        <div class="c-item"><span class="label">Address</span><p>105 Allee Castagnoli<br>ZI Saint Simon — 83440 Tourrettes</p></div>
+        <div class="c-item"><span class="label">Instagram</span><a href="https://www.instagram.com/dna.bartending" target="_blank" rel="noopener">@dna.bartending</a></div>
+        <div class="c-item" style="border-top:none;padding-top:0;margin-top:4px;">
+          <a href="https://www.dna-bartending.com/_files/ugd/60c26e_0d62b0560ff94bda9ce8e99123463bf0.pdf"
+             target="_blank" rel="noopener" class="btn btn-outline">
+            <span class="btn-text">↓ Download the 2025 brochure</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="cform" data-reveal data-d="2"
+            action="mailto:contact@dna-bartending.com?subject=Quote%20Request%20D.N.A.%20Bartending" method="post" enctype="text/plain"
+            aria-label="Quote request form">
+        <div class="form-row">
+          <div class="field"><label for="fn">Your name *</label><input type="text" id="fn" name="name" placeholder="First Last" required autocomplete="name"></div>
+          <div class="field"><label for="fe">Email *</label><input type="email" id="fe" name="email" placeholder="your@email.com" required autocomplete="email"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="fp">Phone</label><input type="tel" id="fp" name="phone" placeholder="+33 6 00 00 00 00" autocomplete="tel"></div>
+          <div class="field">
+            <label for="fs">Requested service *</label>
+            <select id="fs" name="service" required>
+              <option value="" disabled selected>Select…</option>
+              <option value="bartending">D.N.A. Bartending — Open Bar</option>
+              <option value="renting">D.N.A. Renting — Tableware</option>
+              <option value="both">Both</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="fev">Event type *</label>
+            <select id="fev" name="event_type" required>
+              <option value="" disabled selected>Select…</option>
+              <option>Wedding</option>
+              <option>Gala evening</option>
+              <option>Celebration</option>
+              <option>Cocktail reception</option>
+              <option>Private party</option>
+              <option>Conference / meeting</option>
+              <option>Brunch</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="fd">Planned date</label><input type="date" id="fd" name="date"></div>
+        </div>
+        <div class="field"><label for="fm">Your project *</label><textarea id="fm" name="message" placeholder="Describe your event: venue, guest count, atmosphere..." required></textarea></div>
+        <div class="form-submit">
+          <button type="submit" class="btn btn-gold" aria-label="Send your quote request">
+            <span class="btn-text">Send request</span>
+            <span class="btn-arrow" aria-hidden="true"></span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+      <a href="#hero" class="footer-logo">D.N.A. Bartending</a>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav" role="list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#galerie">Gallery</a></li>
+          <li><a href="#evenements">Events</a></li>
+          <li><a href="#engagements">Commitments</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/dna.bartending" target="_blank" rel="noopener" aria-label="Instagram DNA Bartending">Instagram →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">
+        SAS D.N.A. BARTENDING · Share capital €1,000 · SIRET 848 507 109 00033 · RCS Draguignan<br>
+        105 Allée Castagnoli, ZI Saint Simon, 83440 Tourrettes ·
+        <a href="mailto:contact@dna-bartending.com">contact@dna-bartending.com</a> ·
+        <a href="tel:+33494675852">(+33) 04 94 67 58 52</a>
+      </p>
+      <p class="footer-copy">© <span id="year"></span> D.N.A. Bartending. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="back-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <path d="M8 12V4M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>

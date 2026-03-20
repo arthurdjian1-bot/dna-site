@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D.N.A. Renting</title>
+<meta name="description" content="Premium tableware and glassware rental for exceptional events across France.">
+<meta name="theme-color" content="#080808">
+<meta property="og:title" content="D.N.A. Renting">
+<meta property="og:description" content="Premium tableware and glassware rental for exceptional events across France.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="renting-page">
+
+<div id="progress" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<div id="cursor-ring" aria-hidden="true"></div>
+
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="index.html#hero" class="nav-logo" aria-label="D.N.A. Bartending — Home">
+    <svg viewBox="0 0 26 26" fill="none" aria-hidden="true">
+      <circle cx="13" cy="13" r="12" stroke="currentColor" stroke-width=".8"/>
+      <path d="M7 9h12M7 13h8M7 17h10" stroke="currentColor" stroke-width=".8" stroke-linecap="round"/>
+    </svg>
+    D.N.A. Bartending
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="#catalogue">Catalogue</a></li>
+    <li><a href="#logistics">Logistics</a></li>
+    <li><a href="#quote" class="nav-cta">Request Quote</a></li>
+  </ul>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div id="mobile-menu" role="dialog" aria-label="Mobile menu" aria-modal="true">
+  <a href="index.html#services" class="ml">Services</a>
+  <a href="#catalogue" class="ml">Catalogue</a>
+  <a href="#logistics" class="ml">Logistics</a>
+  <a href="#quote" class="ml">Quote</a>
+</div>
+
+<section id="hero" class="page-hero" aria-label="D.N.A. Renting hero">
+  <div class="hero-photo" aria-hidden="true">
+    <img src="images/renting-1.jpg" alt="Premium glassware and tableware staging by D.N.A. Renting" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-grid" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="hero-eyebrow-line" aria-hidden="true"></span>
+      <span class="label">Glassware & Tableware · Across France</span>
+    </div>
+
+    <h1 class="hero-h1">
+      <span class="line"><span>D.N.A.</span></span>
+      <span class="line"><span><em>Renting</em></span></span>
+    </h1>
+
+    <p class="hero-sub">
+      Premium Tableware & Glassware Rental for Exceptional Events Across France
+    </p>
+    <p class="hero-sub" style="margin-top:16px;">
+      Sublimez vos tables avec notre collection de verrerie haut de gamme. Chaque détail est pensé pour que votre événement rayonne d'une élégance incomparable
+    </p>
+
+    <div class="hero-actions">
+      <a href="#quote" class="btn btn-gold">
+        <span class="btn-text">Request a Renting Quote</span>
+        <span class="btn-arrow" aria-hidden="true"></span>
+      </a>
+      <a href="https://www.dna-bartending.com/_files/ugd/60c26e_0d62b0560ff94bda9ce8e99123463bf0.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+        <span class="btn-text">Download our brochure</span>
+        <span class="btn-arrow" aria-hidden="true"></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats" role="list">
+    <div class="hero-stat" role="listitem">
+      <span class="stat-num">07</span>
+      <span class="stat-lbl">Glassware ranges</span>
+    </div>
+    <div class="hero-stat" role="listitem">
+      <span class="stat-num">03</span>
+      <span class="stat-lbl">Service pillars</span>
+    </div>
+    <div class="hero-stat" role="listitem">
+      <span class="stat-num">0</span>
+      <span class="stat-lbl">Surprises on delivery</span>
+    </div>
+  </div>
+</section>
+
+<section id="catalogue" class="section catalog-section" aria-labelledby="catalogue-title">
+  <div class="container">
+    <div class="section-header">
+      <div data-reveal class="catalog-intro">
+        <div class="section-label-row"><span class="label">Catalogue</span></div>
+        <h2 class="section-title" id="catalogue-title">Crystal glassware, signature forms<br><em>and exceptional table settings.</em></h2>
+        <div class="catalog-note">Verrerie haut de gamme sélectionnée, entretien certifié, zéro surprise</div>
+      </div>
+      <p class="section-desc" data-reveal data-d="2">
+        Explore a curated catalogue inspired by the needs of private villas, destination weddings, galas and elevated cocktail receptions. From refined stemware to expressive cocktail silhouettes and premium bar accessories, each range is selected to build a cohesive table story.
+      </p>
+    </div>
+
+    <div class="catalog-grid">
+      <article class="collection-card large" data-reveal>
+        <span class="collection-num" aria-hidden="true">01</span>
+        <div class="collection-copy">
+          <span class="label">Ludwig</span>
+          <h3>Crystal classics<br><em>for every service.</em></h3>
+          <p>Flutes, tumblers, goblets and wine silhouettes designed for elegant dinner service and flowing receptions.</p>
+          <div class="collection-meta">Flute · Shooter · Tumbler · Goblet · White Wine · Red Wine</div>
+        </div>
+        <div class="collection-media three">
+          <img src="images/Ludwig Flûte-min.avif" alt="Ludwig flute glass">
+          <img src="images/Ludwig Tumbler-min.avif" alt="Ludwig tumbler glass">
+          <img src="images/Ludwig Vin rouge-min.avif" alt="Ludwig red wine glass">
+          <img src="images/Ludwig Gobelet-min.avif" alt="Ludwig goblet glass">
+          <img src="images/Ludwig Vin blanc - Eau-min.avif" alt="Ludwig white wine and water glass">
+          <img src="images/Ludwig Shooter-min.avif" alt="Ludwig shooter glass">
+        </div>
+      </article>
+
+      <article class="collection-card medium" data-reveal data-d="1">
+        <span class="collection-num" aria-hidden="true">02</span>
+        <div class="collection-copy">
+          <span class="label">Elvis</span>
+          <h3>Bold stemware<br><em>with presence.</em></h3>
+          <p>An assertive range for contemporary receptions, balancing generous bowls and strong silhouettes.</p>
+          <div class="collection-meta">Flute · Goblet · Tumbler · White Wine · Red Wine</div>
+        </div>
+        <div class="collection-media two">
+          <img src="images/Elvis - Flûte.avif" alt="Elvis flute glass">
+          <img src="images/Elvis - Gobelet.avif" alt="Elvis goblet glass">
+          <img src="images/Elvis - Tumbler.avif" alt="Elvis tumbler glass">
+          <img src="images/Elvis - Vin Blanc.avif" alt="Elvis white wine glass">
+        </div>
+      </article>
+
+      <article class="collection-card medium" data-reveal data-d="2">
+        <span class="collection-num" aria-hidden="true">03</span>
+        <div class="collection-copy">
+          <span class="label">Aretha</span>
+          <h3>Refined hospitality<br><em>for gala tables.</em></h3>
+          <p>An expressive collection mixing goblets, tumblers, dessert wine and coupette formats for layered tablescapes.</p>
+          <div class="collection-meta">Goblet · Tumbler · Flute · Coupette · White Wine · Red Wine · Dessert Wine</div>
+        </div>
+        <div class="collection-media four">
+          <img src="images/Aretha - Gobelet.avif" alt="Aretha goblet glass">
+          <img src="images/Aretha - Tumbler.avif" alt="Aretha tumbler glass">
+          <img src="images/Aretha - Coupette.avif" alt="Aretha coupette glass">
+          <img src="images/Aretha - Vin Blanc.avif" alt="Aretha white wine glass">
+        </div>
+      </article>
+
+      <article class="collection-card tall" data-reveal>
+        <span class="collection-num" aria-hidden="true">04</span>
+        <div class="collection-copy">
+          <span class="label">Freddie</span>
+          <h3>Signature cocktail<br><em>shapes with rhythm.</em></h3>
+          <p>The versatile cocktail range for bars that shift from aperitif to dinner service with flair and precision.</p>
+          <div class="collection-meta">Goblet · Red Wine · Collins · Old Fashioned · Shooter · White Wine · Coupe</div>
+        </div>
+        <div class="collection-media three">
+          <img src="images/Freddie - Gobelet-min.avif" alt="Freddie goblet glass">
+          <img src="images/Freddie - Collins-min.avif" alt="Freddie collins glass">
+          <img src="images/Freddie - Old Fashioned-min.avif" alt="Freddie old fashioned glass">
+          <img src="images/Freddie - Coupe-min.avif" alt="Freddie coupe glass">
+          <img src="images/Freddie - Vin blanc - Eau-min.avif" alt="Freddie white wine and water glass">
+          <img src="images/Freddie - Shooter-min.avif" alt="Freddie shooter glass">
+        </div>
+      </article>
+
+      <article class="collection-card medium" data-reveal data-d="1">
+        <span class="collection-num" aria-hidden="true">05</span>
+        <div class="collection-copy">
+          <span class="label">Bertrand</span>
+          <h3>Precise barware<br><em>for mixed drinks.</em></h3>
+          <p>Collins, coupette, old fashioned and wine service selected for cocktails with strong identity and polished presentation.</p>
+          <div class="collection-meta">Wine · Old Fashioned · Collins · Coupette</div>
+        </div>
+        <div class="collection-media two">
+          <img src="images/Bertrand - Vin.avif" alt="Bertrand wine glass">
+          <img src="images/Bertrand - Old Fashioned.avif" alt="Bertrand old fashioned glass">
+          <img src="images/Bertrand - Collins.avif" alt="Bertrand collins glass">
+          <img src="images/Bertrand - Coupette.avif" alt="Bertrand coupette glass">
+        </div>
+      </article>
+
+      <article class="collection-card medium" data-reveal data-d="2">
+        <span class="collection-num" aria-hidden="true">06</span>
+        <div class="collection-copy">
+          <span class="label">Bono · Janis · Elton</span>
+          <h3>Statement accessories<br><em>for layered styling.</em></h3>
+          <p>Decorative and supporting pieces that elevate the bar presence and complete a premium mise-en-scene.</p>
+          <div class="collection-meta">Accessory edit · Accent pieces · Styling support</div>
+        </div>
+        <div class="collection-media three">
+          <img src="images/Bono-min.avif" alt="Bono accessory piece">
+          <img src="images/Janis-min.avif" alt="Janis accessory piece">
+          <img src="images/Elton-min.avif" alt="Elton accessory piece">
+        </div>
+      </article>
+
+      <article class="collection-card large" data-reveal>
+        <span class="collection-num" aria-hidden="true">07</span>
+        <div class="collection-copy">
+          <span class="label">Tina</span>
+          <h3>Coffee service<br><em>for brunch & dessert moments.</em></h3>
+          <p>Espresso and cappuccino pieces extend the experience beyond cocktails, ideal for morning-after brunches and elegant finishing touches.</p>
+          <div class="collection-meta">Espresso · Cappuccino · Hospitality extension</div>
+        </div>
+        <div class="collection-media two">
+          <img src="images/Tina - Espresso-min.avif" alt="Tina espresso cup">
+          <img src="images/Tina - Cappuccino-min.avif" alt="Tina cappuccino cup">
+          <img src="images/renting-2.jpg" alt="Premium DNA Renting glassware staging">
+          <img src="images/renting-3.jpg" alt="Curated tableware by D.N.A. Renting">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="logistics" class="section" aria-labelledby="logistics-title">
+  <div class="container">
+    <div class="section-header">
+      <div data-reveal>
+        <div class="section-label-row"><span class="label">Logistics</span></div>
+        <h2 class="section-title" id="logistics-title">Three sober pillars,<br><em>one seamless service.</em></h2>
+      </div>
+      <p class="section-desc" data-reveal data-d="2">
+        Beyond the objects themselves, our role is to make selection, transport and execution feel calm, clear and fully aligned with your event standards.
+      </p>
+    </div>
+
+    <div class="logistics-grid">
+      <article class="logistics-card" data-reveal>
+        <span class="logistics-num" aria-hidden="true">01</span>
+        <span class="label">Delivery & Collection</span>
+        <h3>Across<br>France.</h3>
+        <p>Nous livrons sur votre lieu d'événement partout en France, with timing adapted to your installation window and collection planned with the same precision.</p>
+      </article>
+      <article class="logistics-card" data-reveal data-d="1">
+        <span class="logistics-num" aria-hidden="true">02</span>
+        <span class="label">Large Inventory</span>
+        <h3>Piece by piece<br>or by full lot.</h3>
+        <p>Location à la pièce ou par lot for weddings, galas and private receptions, with quantities sized to your guest count and service rhythm.</p>
+      </article>
+      <article class="logistics-card" data-reveal data-d="2">
+        <span class="logistics-num" aria-hidden="true">03</span>
+        <span class="label">Expert Advice</span>
+        <h3>The right glass<br>for the right menu.</h3>
+        <p>Accompagnement dans le choix de la verrerie adaptée à votre carte de cocktails, so every pour, aroma and gesture feels intentional.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="section story-section alt" aria-labelledby="quote-title">
+  <div class="container">
+    <div class="cta-panel" data-reveal>
+      <div class="section-label-row"><span class="label">Call to Action</span></div>
+      <h2 class="section-title" id="quote-title">Build your renting selection<br><em>with confidence.</em></h2>
+      <p>Request a tailored renting quote for your event, then download the 2025 brochure to review the visual language and service universe behind the collection.</p>
+      <div class="story-actions">
+        <a href="index.html#contact" class="btn btn-gold">
+          <span class="btn-text">Request a Renting Quote</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="https://www.dna-bartending.com/_files/ugd/60c26e_0d62b0560ff94bda9ce8e99123463bf0.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+          <span class="btn-text">Download our brochure</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+      <a href="index.html#hero" class="footer-logo">D.N.A. Bartending</a>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav" role="list">
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="#catalogue">Catalogue</a></li>
+          <li><a href="#quote">Quote</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/dna.bartending" target="_blank" rel="noopener" aria-label="Instagram DNA Bartending">Instagram →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">
+        SAS D.N.A. BARTENDING · Share capital €1,000 · SIRET 848 507 109 00033 · RCS Draguignan<br>
+        105 Allée Castagnoli, ZI Saint Simon, 83440 Tourrettes ·
+        <a href="mailto:contact@dna-bartending.com">contact@dna-bartending.com</a> ·
+        <a href="tel:+33494675852">(+33) 04 94 67 58 52</a>
+      </p>
+      <p class="footer-copy">© <span id="year"></span> D.N.A. Bartending. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="back-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <path d="M8 12V4M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>
