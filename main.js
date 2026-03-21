@@ -64,15 +64,18 @@ window.addEventListener('scroll', () => {
 
 const closeMenu = () => {
   mm.classList.remove('open');
+  mm.hidden = true;
   burger.classList.remove('open');
   burger.setAttribute('aria-expanded', 'false');
   body.style.overflow = '';
 };
 
 burger.addEventListener('click', () => {
+  mm.hidden = false;
   const open = mm.classList.toggle('open');
   burger.classList.toggle('open', open);
   burger.setAttribute('aria-expanded', String(open));
+  if (!open) mm.hidden = true;
   body.style.overflow = open ? 'hidden' : '';
 });
 document.querySelectorAll('.ml').forEach((a) => a.addEventListener('click', closeMenu));
@@ -128,8 +131,11 @@ if (sections.length && navAs.length && 'IntersectionObserver' in window) {
       if (!entry.isIntersecting) return;
       navAs.forEach((a) => {
         const active = a.getAttribute('href') === `#${entry.target.id}`;
-        a.style.opacity = active ? '1' : '.6';
-        a.style.color = active ? 'var(--gold)' : '';
+        if (active) {
+          a.setAttribute('aria-current', 'page');
+        } else {
+          a.removeAttribute('aria-current');
+        }
       });
     });
   }, {threshold:.35});
@@ -179,7 +185,46 @@ if (dynamicReviews) {
 }
 
 if (form) {
-  form.addEventListener('submit', function(){
+  const errorBox = document.getElementById('form-errors');
+  const emailField = document.getElementById('fe');
+  const emailError = document.getElementById('email-error');
+  const requiredFields = Array.from(form.querySelectorAll('[required]'));
+
+  const updateErrors = () => {
+    const invalidFields = requiredFields.filter((field) => !field.checkValidity());
+    const emailInvalid = emailField && emailField.value.trim() !== '' && !emailField.checkValidity();
+
+    if (emailError) {
+      emailError.classList.toggle('is-visible', emailInvalid);
+    }
+
+    if (!invalidFields.length) {
+      errorBox.hidden = true;
+      errorBox.textContent = '';
+      return true;
+    }
+
+    const labels = invalidFields.map((field) => {
+      const label = form.querySelector(`label[for="${field.id}"]`);
+      return label ? label.textContent.replace('*', '').trim() : field.name;
+    });
+
+    errorBox.hidden = false;
+    errorBox.textContent = `Please review the following fields: ${labels.join(', ')}.`;
+    return false;
+  };
+
+  requiredFields.forEach((field) => {
+    field.addEventListener('input', updateErrors);
+    field.addEventListener('blur', updateErrors);
+  });
+
+  form.addEventListener('submit', function(event){
+    if (!updateErrors()) {
+      event.preventDefault();
+      return;
+    }
+
     const t = this.querySelector('[type=submit] .btn-text');
     if (!t) return;
     t.textContent = 'Opening your email app...';
